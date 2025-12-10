@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:day10/day10.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:day9/day9.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:day8/day8.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:day7/day7.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:day6/day6.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:day5/day5.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:day4/day4.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:day3/day3.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:day2/day2.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:day1/day1.xcodeproj">
+   </FileRef>
+</Workspace>
