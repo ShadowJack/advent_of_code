@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BE8D7C582EEB518B00BB94AB /* SwiftZ3 in Frameworks */ = {isa = PBXBuildFile; productRef = BE8D7C572EEB518B00BB94AB /* SwiftZ3 */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		BE8D7BFC2EE9DE3800BB94AB /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
@@ -49,6 +53,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BE8D7C582EEB518B00BB94AB /* SwiftZ3 in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -91,6 +96,7 @@
 			);
 			name = day10;
 			packageProductDependencies = (
+				BE8D7C572EEB518B00BB94AB /* SwiftZ3 */,
 			);
 			productName = day10;
 			productReference = BE8D7BFE2EE9DE3800BB94AB /* day10 */;
@@ -120,6 +126,9 @@
 			);
 			mainGroup = BE8D7BF52EE9DE3800BB94AB;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BE8D7C542EEB518B00BB94AB /* XCRemoteSwiftPackageReference "swift-z3" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BE8D7BFF2EE9DE3800BB94AB /* Products */;
 			projectDirPath = "";
@@ -262,7 +271,14 @@
 		BE8D7C062EE9DE3800BB94AB /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ACCELERATE_NEW_LAPACK = 1;
 				CODE_SIGN_STYLE = Automatic;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+					"DACCELERATE_LAPACK_ILP64=1",
+					"DACCELERATE_NEW_LAPACK=1",
+				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
@@ -273,6 +289,7 @@
 		BE8D7C072EE9DE3800BB94AB /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ACCELERATE_NEW_LAPACK = 1;
 				CODE_SIGN_STYLE = Automatic;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -303,6 +320,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BE8D7C542EEB518B00BB94AB /* XCRemoteSwiftPackageReference "swift-z3" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/LuizZak/swift-z3.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BE8D7C572EEB518B00BB94AB /* SwiftZ3 */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BE8D7C542EEB518B00BB94AB /* XCRemoteSwiftPackageReference "swift-z3" */;
+			productName = SwiftZ3;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BE8D7BF62EE9DE3800BB94AB /* Project object */;
 }
