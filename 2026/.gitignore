@@ -1,0 +1,4 @@
+node_modules/
+# Puzzle inputs shouldn't be shared publicly (AoC request)
+day*/input.txt
+.DS_Store
