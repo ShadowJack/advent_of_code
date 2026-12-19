@@ -6,7 +6,8 @@
     "day1": "bun run day1/index.ts",
     "new": "bun run scripts/new-day.ts",
     "typecheck": "tsc --noEmit",
-    "day2": "bun run day2/index.ts"
+    "day2": "bun run day2/index.ts",
+    "day3": "bun run day3/index.ts"
   },
   "devDependencies": {
     "@types/bun": "latest",
